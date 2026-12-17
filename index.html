@@ -301,7 +301,7 @@
       <h1 class="rv"><span class="grad" id="name">Omar Bouhaja</span></h1>
       <div class="role rv"><span id="typed">Analyste SOC</span><span class="caret"></span></div>
       <p class="lead rv" data-i18n="lead">Élève-ingénieur en cybersécurité, double diplôme 3iL Ingénieurs / ESPRIT. Je construis des chaînes de détection de bout en bout : collecte de logs, règles, triage et automatisation de la réponse.</p>
-      <div class="status rv"><span class="dot"></span><span data-i18n="status">Disponible · stage de 4 mois dès avril 2027</span></div>
+      <div class="status rv"><span class="dot"></span><span data-i18n="status">Disponible · stage de 4 mois du 14 avril au 4 août 2027</span></div>
       <div class="cta rv">
         <a class="btn primary" href="#contact" data-i18n="cta1">Me contacter</a>
         <a class="btn" href="#defi" data-i18n="cta2">Tester le défi SOC ▸</a>
@@ -322,7 +322,7 @@
 <div class="wrap">
   <section class="first">
     <div class="stats">
-      <div class="stat rv"><b data-count="2">2</b><span data-i18n="s1">stages en cybersécurité, dont un mini-SOC déployé from scratch</span></div>
+      <div class="stat rv"><b data-count="19">19</b><span data-i18n="s1">règles de détection Wazuh mappées sur MITRE ATT&amp;CK, dont 15 testées avec Atomic Red Team</span></div>
       <div class="stat rv"><b data-count="2" data-suf="×">2</b><span data-i18n="s2">1<sup>re</sup> place en hackathon / challenge en 2026</span></div>
       <div class="stat rv"><b data-count="7">7</b><span data-i18n="s3">certifications et badges (Cisco NetAcad, AWS Academy, Hedera…)</span></div>
       <div class="stat rv"><b data-count="3">3</b><span data-i18n="s4">langues : français, anglais, arabe</span></div>
@@ -338,13 +338,16 @@
         <div class="jhead"><span class="chip logo"><img src="assets/logos/bh-assurance.webp" alt="Logo BH Assurance" width="46" height="46" loading="lazy"></span><div>
         <div class="meta" data-i18n="j1m">juin – août 2026 · Tunis</div>
         <h3 data-i18n="j1t">Stagiaire Cybersécurité <em>— BH Assurance</em></h3>
-        <div class="ctx" data-i18n="j1c">Compagnie d'assurance cotée (groupe BH Bank)</div>
+        <div class="ctx" data-i18n="j1c">Direction de la Sécurité Informatique · compagnie d'assurance cotée (groupe BH Bank)</div>
         </div></div>
         <ul>
-          <li data-i18n="j1a">Conception d'une architecture de collecte de logs Windows et d'IOC adaptée à un réseau segmenté.</li>
-          <li data-i18n="j1b">Analyse des flux de journalisation pour améliorer la visibilité du SI et la détection.</li>
+          <li data-i18n="j1a">Écrit 15 règles Wazuh mappées sur MITRE ATT&amp;CK (T1059.001, T1003.001, T1053.005), testées avec Atomic Red Team. Exclusions ciblées : faux positifs réduits de 78 % sur ces tests, techniques visées toujours détectées.</li>
+          <li data-i18n="j1b">Traité de bout en bout des scénarios d'incident simulés, dont un PowerShell encodé suivi d'un accès mémoire LSASS : détection Sysmon (Event ID 1 et 10), qualification par l'arbre de processus, enrichissement MISP, confinement, dossier d'incident dans TheHive.</li>
+          <li data-i18n="j1d">Automatisé l'enrichissement des IOC avec MISP et structuré dans TheHive les workflows de triage, suivi et escalade.</li>
+          <li data-i18n="j1e">Développé (contributeur principal) un tableau de bord de triage : un LLM local résume le contexte des alertes Wazuh/Sysmon et leur mapping MITRE pour l'analyste N1.</li>
+          <li data-i18n="j1f">Construit en binôme le banc de test SOC, hors production : 3 endpoints Windows, 5 sources de logs (Sysmon, Windows Security/System, pfSense/OPNsense, Syslog réseau, Zabbix).</li>
         </ul>
-        <div class="tags"><span class="tag">Logs Windows</span><span class="tag">Sysmon</span><span class="tag">IOC</span><span class="tag">Segmentation</span></div>
+        <div class="tags"><span class="tag">Wazuh</span><span class="tag">Sysmon</span><span class="tag">MITRE ATT&amp;CK</span><span class="tag">Atomic Red Team</span><span class="tag">TheHive</span><span class="tag">MISP</span><span class="tag">LLM</span></div>
       </div>
       <div class="job rv">
         <div class="jhead"><span class="chip" aria-hidden="true">TGRS</span><div>
@@ -353,10 +356,10 @@
         <div class="ctx" data-i18n="j2c">Bureau d'études géotechniques (BTP)</div>
         </div></div>
         <ul>
-          <li data-i18n="j2a">Déploiement d'un mini-SOC de supervision des endpoints.</li>
-          <li data-i18n="j2b">Collecte d'événements de sécurité, rédaction de règles de détection, suivi des alertes.</li>
+          <li data-i18n="j2a">Déployé une supervision centralisée de la sécurité des endpoints (Wazuh, Sysmon, ELK, Zabbix).</li>
+          <li data-i18n="j2b">Collecte des événements, 4 règles de détection écrites, alertes qualifiées et suivies.</li>
         </ul>
-        <div class="tags"><span class="tag">Wazuh</span><span class="tag">EDR</span><span class="tag">Règles de détection</span><span class="tag">Triage</span></div>
+        <div class="tags"><span class="tag">Wazuh</span><span class="tag">Sysmon</span><span class="tag">ELK</span><span class="tag">Zabbix</span><span class="tag">Règles de détection</span></div>
       </div>
       <div class="job rv">
         <div class="jhead"><span class="chip logo"><img src="assets/logos/altersis.webp" alt="Logo ALTERSIS" width="46" height="46" loading="lazy"></span><div>
@@ -439,7 +442,13 @@
     </div>
     <div class="skills">
       <div class="skill wide rv"><h3>SOC / Blue Team</h3><div class="tags">
-        <span class="tag">Wazuh (SIEM)</span><span class="tag">EDR</span><span class="tag">Suricata (IDS/IPS)</span><span class="tag">Shuffle (SOAR)</span><span class="tag">TheHive</span><span class="tag">MISP</span><span class="tag">MITRE ATT&amp;CK</span><span class="tag">Sysmon</span><span class="tag">Syslog</span><span class="tag">Logs Windows</span><span class="tag">Wireshark</span><span class="tag">Règles de détection</span><span class="tag">Triage d'alertes</span><span class="tag">Réponse aux incidents</span><span class="tag">IOC</span>
+        <span class="tag">Wazuh (SIEM)</span><span class="tag">EDR</span><span class="tag">Suricata (IDS/IPS)</span><span class="tag">Shuffle (SOAR)</span><span class="tag">TheHive</span><span class="tag">MISP</span><span class="tag">MITRE ATT&amp;CK</span><span class="tag">Sysmon</span><span class="tag">Syslog</span><span class="tag">Logs Windows</span><span class="tag">Wireshark</span><span class="tag">Règles de détection</span><span class="tag">Règles Sigma</span><span class="tag">Atomic Red Team</span><span class="tag">ELK (Elastic Stack)</span><span class="tag">Zabbix</span><span class="tag">Triage d'alertes</span><span class="tag">Escalade</span><span class="tag">Réponse aux incidents</span><span class="tag">Rapports d'incident</span><span class="tag">Fiches réflexes</span><span class="tag">Analyse de phishing</span><span class="tag">IOC</span>
+      </div></div>
+      <div class="skill rv"><h3 data-i18n="c6">Pratiqué en lab</h3><div class="tags">
+        <span class="tag">Splunk (SPL)</span><span class="tag">Microsoft Sentinel (KQL)</span><span class="tag">Microsoft Defender XDR</span><span class="tag">SentinelOne (EDR)</span><span class="tag">Volatility</span><span class="tag">Autopsy</span><span class="tag">FTK Imager</span><span class="tag">Nessus / OpenVAS</span>
+      </div></div>
+      <div class="skill rv"><h3 data-i18n="c7">Systèmes &amp; cloud</h3><div class="tags">
+        <span class="tag">Linux</span><span class="tag">Active Directory</span><span class="tag">Azure / Entra ID</span><span class="tag">AWS</span><span class="tag">Docker</span>
       </div></div>
       <div class="skill rv"><h3 data-i18n="c2">Sécurité réseau</h3><div class="tags">
         <span class="tag">pfSense</span><span class="tag">OPNsense</span><span class="tag">Pare-feu</span><span class="tag">Segmentation</span><span class="tag">Routage / commutation Cisco</span>
@@ -451,7 +460,7 @@
         <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning (LSTM)</span><span class="tag">Séries temporelles</span><span class="tag">Détection d'anomalies</span>
       </div></div>
       <div class="skill rv"><h3 data-i18n="c5">Développement</h3><div class="tags">
-        <span class="tag">Python</span><span class="tag">Bash</span><span class="tag">SQL (MySQL)</span><span class="tag">Git</span><span class="tag">Dév. sécurisé</span><span class="tag">notions : C, C++, Java, JS, PHP, React</span>
+        <span class="tag">Python</span><span class="tag">PowerShell</span><span class="tag">Bash</span><span class="tag">SQL (MySQL)</span><span class="tag">Git</span><span class="tag">Dév. sécurisé</span><span class="tag">notions : C, C++, Java, JS, PHP, React</span>
       </div></div>
     </div>
   </section>
@@ -514,7 +523,7 @@
     <div class="box rv">
       <h2 data-n="08" style="display:inline-block">Contact</h2>
       <h3 data-i18n="ct">Un stagiaire SOC pour avril 2027 ?</h3>
-      <p data-i18n="cp">Je cherche un stage ingénieur de 4 mois en SOC / détection et réponse aux incidents. Limoges, Toulouse ou Paris.</p>
+      <p data-i18n="cp">Je cherche un stage ingénieur de 4 mois en SOC / détection et réponse aux incidents, du 14 avril au 4 août 2027. Mobile partout en France.</p>
       <div class="cta">
         <a class="btn primary" href="mailto:bouhajaomar1@gmail.com">bouhajaomar1@gmail.com</a>
         <a class="btn" href="https://www.linkedin.com/in/omar-bouhaja" target="_blank" rel="noopener">linkedin.com/in/omar-bouhaja ↗</a>
@@ -536,19 +545,22 @@
   var EN = {
     n1:"experience", n2:"projects", n3:"skills", n4:"education", n6:"challenge",
     lead:"Cybersecurity engineering student, double degree 3iL Ingénieurs / ESPRIT. I build detection pipelines end to end: log collection, rules, triage and automated response.",
-    status:"Available · 4-month internship from April 2027",
+    status:"Available · 4-month internship, 14 April to 4 August 2027",
     cta1:"Get in touch", cta2:"Try the SOC challenge ▸",
-    s1:"cybersecurity internships, including a mini-SOC deployed from scratch",
+    s1:"Wazuh detection rules mapped to MITRE ATT&amp;CK, 15 of them tested with Atomic Red Team",
     s2:"1<sup>st</sup> place in a hackathon / challenge in 2026",
     s3:"certifications and badges (Cisco NetAcad, AWS Academy, Hedera…)",
     s4:"languages: French, English, Arabic",
     h1:"Experience", b1:"In the field: build visibility first, then detection.",
-    j1m:"Jun – Aug 2026 · Tunis", j1t:"Cybersecurity Intern <em>— BH Assurance</em>", j1c:"Listed insurance company (BH Bank group)",
-    j1a:"Designed a Windows log and IOC collection architecture suited to a segmented network.",
-    j1b:"Analysed logging flows to improve visibility over the information system and detection.",
+    j1m:"Jun – Aug 2026 · Tunis", j1t:"Cybersecurity Intern <em>— BH Assurance</em>", j1c:"IT Security Department · listed insurance company (BH Bank group)",
+    j1a:"Wrote 15 Wazuh rules mapped to MITRE ATT&amp;CK (T1059.001, T1003.001, T1053.005), tested with Atomic Red Team. Targeted exclusions cut false positives by 78% on these tests, with the targeted techniques still detected.",
+    j1b:"Handled simulated incident scenarios end to end, including encoded PowerShell followed by LSASS memory access: Sysmon detection (Event ID 1 and 10), process-tree qualification, MISP enrichment, containment, incident case in TheHive.",
+    j1d:"Automated IOC enrichment with MISP and set up triage, follow-up and escalation workflows in TheHive.",
+    j1e:"Developed (main contributor) a triage dashboard where a local LLM summarises Wazuh/Sysmon alert context and its MITRE mapping for the L1 analyst.",
+    j1f:"Built the SOC test bench with a teammate, outside production: 3 Windows endpoints, 5 log sources (Sysmon, Windows Security/System, pfSense/OPNsense, network Syslog, Zabbix).",
     j2m:"Jun – Aug 2025 · Tunisia", j2t:"Cybersecurity Intern <em>— TGRS</em>", j2c:"Geotechnical engineering firm (construction)",
-    j2a:"Deployed a mini-SOC for endpoint monitoring.",
-    j2b:"Collected security events, wrote detection rules and followed up on alerts.",
+    j2a:"Deployed centralised endpoint security monitoring (Wazuh, Sysmon, ELK, Zabbix).",
+    j2b:"Collected events, wrote 4 detection rules, qualified and followed up on alerts.",
     j3m:"Jul – Aug 2023 · Tunis", j3t:"Mobile Development Intern <em>— AlterSIS Performance</em>", j3c:"Agency of the French ALTERSIS group (application performance testing)",
     j3a:"Developed and tested mobile applications.",
     h2:"Projects &amp; awards", b2:"Detection, automated response and AI applied to security.",
@@ -562,7 +574,7 @@
     p6t:"Secure web platform", p6:"Input validation and password hashing following OWASP recommendations.",
     h3:"Skills", b3:"My detection pipeline, end to end.",
     k1:"Collection", k1d:"Sysmon · Syslog<br>Windows logs", k2:"Detection", k2d:"Wazuh · Suricata<br>detection rules", k4:"Response",
-    c2:"Network security", c3:"Offensive", c4:"AI &amp; Data", c5:"Development",
+    c2:"Network security", c3:"Offensive", c4:"AI &amp; Data", c5:"Development", c6:"Practised in lab", c7:"Systems &amp; cloud",
     h4:"Education",
     e1:"Engineering degree — Cybersecurity", e1s:"3iL Ingénieurs, Limoges · double degree",
     e2:"Engineering programme — Cybersecurity", e2s:"ESPRIT, Tunis · double degree",
@@ -584,10 +596,10 @@
     m5:"The Hashgraph Association · Oct 2026", m6:"Web pentest, vulnerability research, fuzzing",
     h7:"Challenge", b7:"One minute in my seat: your turn to triage the alerts.",
     ct:"Looking for a SOC intern for April 2027?",
-    cp:"I'm looking for a 4-month engineering internship in SOC / detection and incident response. Limoges, Toulouse or Paris.",
+    cp:"I'm looking for a 4-month engineering internship in SOC / detection and incident response, from 14 April to 4 August 2027. Open to any location in France.",
     ft:"made in Limoges", egg:"psst: click the background to inject a threat into the network"
   };
-  var TAGS = {"Logs Windows":"Windows logs","Règles de détection":"Detection rules","Triage d'alertes":"Alert triage","Réponse aux incidents":"Incident response","Pare-feu":"Firewall","Routage / commutation Cisco":"Cisco routing / switching","Pentest web (OWASP Top 10)":"Web pentest (OWASP Top 10)","Scan de vulnérabilités":"Vulnerability scanning","Séries temporelles":"Time series","Détection d'anomalies":"Anomaly detection","Dév. sécurisé":"Secure development","notions : C, C++, Java, JS, PHP, React":"basics: C, C++, Java, JS, PHP, React"};
+  var TAGS = {"Logs Windows":"Windows logs","Règles de détection":"Detection rules","Triage d'alertes":"Alert triage","Réponse aux incidents":"Incident response","Règles Sigma":"Sigma rules","Escalade":"Escalation","Rapports d'incident":"Incident reports","Fiches réflexes":"Response runbooks","Analyse de phishing":"Phishing analysis","Pare-feu":"Firewall","Routage / commutation Cisco":"Cisco routing / switching","Pentest web (OWASP Top 10)":"Web pentest (OWASP Top 10)","Scan de vulnérabilités":"Vulnerability scanning","Séries temporelles":"Time series","Détection d'anomalies":"Anomaly detection","Dév. sécurisé":"Secure development","notions : C, C++, Java, JS, PHP, React":"basics: C, C++, Java, JS, PHP, React"};
   var TITLE = {fr:"Omar Bouhaja — Analyste SOC / Blue Team", en:"Omar Bouhaja — SOC Analyst / Blue Team"};
   var i18nEls = $$('[data-i18n]'); i18nEls.forEach(function(el){ el._fr = el.innerHTML; });
   var tagEls = $$('.tag'); tagEls.forEach(function(el){ el._fr = el.textContent; });
@@ -647,7 +659,7 @@
     ['l3','rule 5501  lvl 03  formation : 3iL Ingénieurs × ESPRIT','rule 5501  lvl 03  education: 3iL Ingénieurs × ESPRIT'],
     ['l3','rule 5502  lvl 03  langues : FR / EN / AR','rule 5502  lvl 03  languages: FR / EN / AR'],
     ['l10','rule 87104 lvl 10  mini-SOC déployé from scratch (TGRS)','rule 87104 lvl 10  mini-SOC deployed from scratch (TGRS)'],
-    ['l10','rule 92650 lvl 10  collecte logs Windows + IOC (BH Assurance)','rule 92650 lvl 10  Windows logs + IOC collection (BH Assurance)'],
+    ['l10','rule 92650 lvl 10  15 règles Wazuh · -78 % FP (BH Assurance)','rule 92650 lvl 10  15 Wazuh rules · -78% FP (BH Assurance)'],
     ['l12','rule 100200 lvl 12 1re place · Hackathon Cyber AI 2026','rule 100200 lvl 12 1st place · Hackathon Cyber AI 2026'],
     ['l12','rule 100201 lvl 12 1re place · ESPRIT Smart Campus 2026','rule 100201 lvl 12 1st place · ESPRIT Smart Campus 2026'],
     ['ok','[ OK ] corrélation terminée · 6 événements','[ OK ] correlation complete · 6 events'],
